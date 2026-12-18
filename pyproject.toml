@@ -1,0 +1,13 @@
+[build-system]
+requires = ["setuptools>=61"]
+build-backend = "setuptools.build_meta"
+[project]
+name = "archiveseeker"
+version = "1.0.0"
+description = "Benchmark gzip/bz2/lzma levels on a file or folder and recommend one for compress-once archives."
+requires-python = ">=3.10"
+license = {text = "MIT"}
+[project.scripts]
+archiveseeker = "archiveseeker.__main__:main"
+[tool.setuptools]
+packages = ["archiveseeker"]
